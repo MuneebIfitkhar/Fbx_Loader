@@ -1,0 +1,18 @@
+{
+  "task": "Dynamic Humanoid Character Loader",
+  "description": "JSON defines the available characters, their prefab paths, and IDs for button-driven loading in Unity.",
+  "characters": [
+    {
+      "id": "Remy",
+      "name": "Remy Character",
+      "prefab_path": "Characters/Remy",
+      "humanoid": true
+    },
+    {
+      "id": "Maria",
+      "name": "Maria Character",
+      "prefab_path": "Characters/Maria",
+      "humanoid": true
+    }
+  ]
+}
