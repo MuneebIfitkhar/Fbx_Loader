@@ -22,6 +22,7 @@ public class CharacterManager : MonoBehaviour
 
     public Button remyLoader;
     public Button mariaLoader;
+    public Button pinkyLoader;
 
 
     void Start()
@@ -54,6 +55,12 @@ public class CharacterManager : MonoBehaviour
             LoadCharacter("Maria");   
         });
     }
+    if(pinkyLoader != null)
+    {
+        pinkyLoader.onClick.AddListener(()=>{
+            LoadCharacter("Pinky");   
+        });
+    }         
 
     }
 
